@@ -25,5 +25,5 @@ async function loadConfig() {
         console.error('WhatsApp Error:', error);
     }
 }
-
+document.getElementById('year').textContent = new Date().getFullYear();
 document.addEventListener('DOMContentLoaded', loadConfig);
