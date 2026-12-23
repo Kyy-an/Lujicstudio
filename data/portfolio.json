@@ -31,5 +31,23 @@
       "image": "image/portofolio/project/banner-01.png",
       "featured": true
     }
+    {,
+      "id": 2,
+      "title": "Logo Store Design",
+      "category": "logo",
+      "description": "BOSS NUEL MARKET",
+      "thumbnail": "image/portofolio/project/logo-01.png",
+      "image": "image/portofolio/project/logo-01.png",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Feed Instragam Design",
+      "category": "feed",
+      "description": "BOSS NUEL MARKET",
+      "thumbnail": "image/portofolio/project/feed-01.png",
+      "image": "image/portofolio/project/feed-01.png",
+      "featured": true
+    }
   ]
 }
