@@ -30,24 +30,6 @@
       "thumbnail": "image/portofolio/banner-01.png",
       "image": "image/portofolio/banner-01.png",
       "featured": true
-    },
-    {
-      "id": 2,
-      "title": "Banner Store Design",
-      "category": "banner",
-      "description": "iKULL MARKET 02",
-      "thumbnail": "image/portofolio/banner-01.png",
-      "image": "image/portofolio/banner-01.png",
-      "featured": true
-    },
-    {
-      "id": 3,
-      "title": "Brand Identity Design",
-      "category": "logo",
-      "description": "Desain logo profesional untuk membangun identitas visual sebuah brand.",
-      "thumbnail": "image/portofolio/display/display-03.png",
-      "image": "image/portofolio/display/display-03.png",
-      "featured": true
     }
   ]
 }
