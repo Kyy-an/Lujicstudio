@@ -30,8 +30,8 @@
       "thumbnail": "image/portofolio/project/banner-01.png",
       "image": "image/portofolio/project/banner-01.png",
       "featured": true
-    }
-    {,
+    },
+    {
       "id": 2,
       "title": "Logo Store Design",
       "category": "logo",
