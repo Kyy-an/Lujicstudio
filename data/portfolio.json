@@ -39,6 +39,15 @@
       "thumbnail": "image/portofolio/project/feed-01.png",
       "image": "image/portofolio/project/feed-01.png",
       "featured": true
+    },
+    {
+      "id": 3,
+      "title": "UNO DESTINO Design",
+      "category": "logo",
+      "description": "Esports Logo",
+      "thumbnail": "image/portofolio/project/logo-01.png",
+      "image": "image/portofolio/project/logo-01.png",
+      "featured": true
     }
   ]
 }
