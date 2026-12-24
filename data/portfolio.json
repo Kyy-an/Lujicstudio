@@ -14,7 +14,7 @@
     },
     {
       "id": "video",
-      "name": "Video"
+      "name": "Video Design"
     },
     {
       "id": "clothing",
@@ -24,29 +24,26 @@
   "projects": [
     {
       "id": 1,
-      "title": "BOSS NUEL MARKET Design",
+      "title": "BOSS NUEL MARKET",
       "category": "feed",
-      "description": "BOSS NUEL MARKET",
-      "thumbnail": "image/portofolio/project/feed-02.png",
-      "image": "image/portofolio/project/feed-02.png",
+      "media": "image/portofolio/project/feed-02.png",
+      "description": "BOSS NUEL MARKET Design",
       "featured": true
     },
     {
       "id": 2,
-      "title": "iKULL MARKET 02 Design",
+      "title": "iKULL MARKET 02",
       "category": "feed",
-      "description": "iKULL MARKET 02",
-      "thumbnail": "image/portofolio/project/feed-01.png",
-      "image": "image/portofolio/project/feed-01.png",
+      "media": "image/portofolio/project/feed-01.png",
+      "description": "iKULL MARKET 02 Design",
       "featured": true
     },
     {
       "id": 3,
-      "title": "UNO DESTINO Design",
+      "title": "UNO DESTINO",
       "category": "logo",
-      "description": "Esports Logo",
-      "thumbnail": "image/portofolio/project/logo-01.png",
-      "image": "image/portofolio/project/logo-01.png",
+      "media": "image/portofolio/project/logo-01.png",
+      "description": "Esports Logo Design",
       "featured": true
     }
   ]
