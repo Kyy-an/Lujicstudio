@@ -45,6 +45,14 @@
       "media": "image/portofolio/project/logo-01.png",
       "description": "Esports Logo Design",
       "featured": true
+    },
+    {
+      "id": 4,
+      "title": "VOIDRAX",
+      "category": "logo",
+      "media": "image/portofolio/project/logo-02.png",
+      "description": "Esports Logo Design",
+      "featured": true
     }
   ]
 }
